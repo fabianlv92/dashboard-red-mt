@@ -1,4 +1,4 @@
-# Red de Media Tensión · Área Metropolitana
+# Red de Media Tensión · Sistema METRO
 
 Dashboard de la red MT 23 kV (ANDE). Elaborado por Ing. Fabián Lovera · Dirección Ejecutiva de Proyectos de Redes Inteligentes.
 
